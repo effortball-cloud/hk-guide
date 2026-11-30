@@ -63,7 +63,7 @@ Found a closed shop or a wrong price? Open an [issue](https://github.com/effortb
 
 ## License and sources
 
-- Code: [MIT](LICENSE)
+- Code: [MIT](LICENSE) · data and content terms: [DATA_LICENSE.md](DATA_LICENSE.md)
 - Guide text and place data (`src/places.js`, `src/data_extra.js`, `geo.json`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Map: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors · [Leaflet](https://leafletjs.com/)
 - Instagram reels, blogs and YouTube videos are referenced by **link and account name only**. No videos, photos or original text are included; rights stay with their creators. Ask in Issues and a link will be removed.
